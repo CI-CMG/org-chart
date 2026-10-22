@@ -278,6 +278,7 @@ const meta_graph = {
     // { id: "NCEI Search, Discovery, & Data Access", group: 2 },
     { id: "Ryan Berkheimer", group: 0 },
     { id: "Jesse Varner", group: 0 },
+    { id: "Will Alvis", group: 0 },
     // BTeam
     { id: "Jessica Nation", group: 0 },
     { id: "Kevin Lally", group: 0 },
@@ -1406,6 +1407,11 @@ const meta_graph = {
     },
     {
       source: "Ryan Berkheimer",
+      target: "DAB",
+      predicate: "associatedWith",
+    },
+    {
+      source: "Will Alvis",
       target: "DAB",
       predicate: "associatedWith",
     },
