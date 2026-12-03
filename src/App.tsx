@@ -13,6 +13,7 @@ const meta_graph = {
     { id: "Quincy Cantu", group: 0 },
     { id: "Rachel Peterson", group: 0 },
     { id: "Vidhyadhari Gondle", group: 0 },
+    { id: "Rachel Typrin", group: 0 },
     //
     { id: "Alexander Hoelzemann", group: 0 },
     { id: "Qin Lv", group: 0 },
@@ -75,6 +76,46 @@ const meta_graph = {
     // { id: "Richard Saltus", group: 0 },
     // { id: "Samuel Califf", group: 0 },
     // { id: "Trevor Leonard", group: 0 },
+    // --- CIREs FELLOWS ---
+    // start CIRES FELLOWS
+    { id: "Jennifer Balch", description: "ESIIL Director, Professor of Geography", group: 0 },
+    { id: "Ellie Browne", description: "Associate Professor, Chemistry", group: 0 },
+    { id: "John Cassano", description: "NSIDC Lead Scientist, Teaching Faculty", group: 0 },
+    { id: "Shelley Copley", description: "Professor of Molecular, Cellular and Developmental Biology", group: 0 },
+    { id: "Lang Farmer", description: "Professor of Geological Sciences, Divisional Dean for Natural Sciences", group: 0 },
+    { id: "Noah Fierer", description: "Professor of Ecology and Evolutionary Biology, Center for Microbial Explora", group: 0 },
+    { id: "Jazlynn Hall", description: "Assistant Professor, Ecology and Evolutionary Biology", group: 0 },
+    { id: "Eve-Lyn Hinckley", description: "Associate Professor, Ecology and Evolutionary Biology", group: 0 },
+    { id: "Craig Jones", description: "Professor of Earth Sciences", group: 0 },
+    { id: "Jen Kay", description: "Professor of Atmospheric and Oceanic Sciences", group: 0 },
+    { id: "Kathryn Materna", description: "Assistant Professor of Geological Sciences", group: 0 },
+    { id: "Stephen Montzka", description: "NOAA Research Chemist for NOAA ESRL Global Monitoring Laboratory", group: 0 },
+    { id: "Mark Serreze", description: "NSIDC Director, Distinguished Professor of Geography", group: 0 },
+    { id: "Matthew Shupe", description: "Senior Research Scientist for NOAA Earth System Research Laboratories", group: 0 },
+    { id: "Kristy Tiampo", description: "Professor of Geological Sciences, Director of ESOC", group: 0 },
+    { id: "Greg Tucker", description: "Professor of Geological Sciences", group: 0 },
+    { id: "Rainer Volkamer", description: "Professor of Chemistry", group: 0 },
+    { id: "Rajagopalan Balaji", description: "Distinguished Professor of Civil, Environmental, and Architectural Engineering", group: 0 },
+    { id: "Max Boykoff", description: "Professor and Director of Environmental Studies", group: 0 },
+    { id: "Antonietta Capotondi", description: "Senior Research Scientist for Dynamics and Multiscale Interactions", group: 0 },
+    { id: "Xinzhao Chu", description: "Professor of Aerospace Engineering Sciences", group: 0 },
+    { id: "Ellen Considine", description: "Assistant Professor of Geography", group: 0 },
+    { id: "Joost de Gouw", description: "Professor of Chemistry", group: 0 },
+    { id: "Graham Feingold", description: "NOAA Research Scientist for Earth System Research Laboratories", group: 0 },
+    { id: "Khosro Ghobadi-Far", description: "Assistant Professor of Aerospace Engineering Sciences", group: 0 },
+    { id: "Mike Hardesty", description: "CIRES Senior Research Scientist and Director of CIRES Environmental Observa", group: 0 },
+    { id: "Jose Jimenez", description: "Distinguished of Chemistry", group: 0 },
+    { id: "Kris Karnauskas", description: "Associate Professor of Atmospheric and Oceanic Sciences", group: 0 },
+    { id: "Ben Livneh", description: "Associate Professor of Civil, Environmental, and Architectural Engineering", group: 0 },
+    { id: "Sara Meerow", description: "Associate Professor of Geography", group: 0 },
+    { id: "Steven Nerem", description: "Professor of Aerospace Engineering Sciences", group: 0 },
+    { id: "Anne Sheehan", description: "Distinguished Professor of Earth Science", group: 0 },
+    { id: "Katherine Siegel", description: "Assistant Professor of Geography", group: 0 },
+    { id: "Maggie Tolbert", description: "Distinguished Professor of Chemistry", group: 0 },
+    { id: "Dave Turner", description: "Atmospheric Physicist", group: 0 },
+    { id: "Paul Ziemann", description: "Professor of Chemistry", group: 0 },
+    // end CIRES FELLOWS
+    // 
     // DEM Team
     {
       id: "DEM Team",
@@ -606,7 +647,12 @@ const meta_graph = {
       target: "GSB Dev Team",
       predicate: "associatedWith",
     },
-    //{ source: "Rudy Klucik", target: "Hazel", predicate: "associatedWith" },
+    {
+      source: "Rachel Typrin",
+      target: "GSB Dev Team",
+      predicate: "associatedWith",
+    },
+    { source: "Rachel Typrin", target: "Argonaut", predicate: "associatedWith" },
     { source: "Rudy Klucik", target: "EchoFish", predicate: "associatedWith" },
     // { source: "Bary Eakins", target: "Tharp", predicate: "associatedWith" },
     {
@@ -887,6 +933,11 @@ const meta_graph = {
       source: "Waleed Abdalati",
       target: "CIRES",
       predicate: "directorOf",
+    },
+    {
+      source: "Waleed Abdalati",
+      target: "CIRES Fellows",
+      predicate: "associatedWith",
     },
     {
       source: "Eric Anderson",
@@ -1798,11 +1849,49 @@ const meta_graph = {
     { source: "Lloyd Izard", target: "echopype", predicate: "associatedWith" },
     { source: "Wu-Jung Lee", target: "echopype", predicate: "associatedWith" },
     { source: "echopype", target: "EchoFish", predicate: "associatedWith" },
+    //
+    // start CIRES FELLOWS
+    { source: "Jennifer Balch", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Ellie Browne", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "John Cassano", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Shelley Copley", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Lang Farmer", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Noah Fierer", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Jazlynn Hall", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Eve-Lyn Hinckley", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Craig Jones", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Jen Kay", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Kathryn Materna", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Stephen Montzka", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Mark Serreze", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Matthew Shupe", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Kristy Tiampo", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Greg Tucker", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Rainer Volkamer", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Rajagopalan Balaji", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Max Boykoff", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Antonietta Capotondi", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Xinzhao Chu", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Ellen Considine", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Joost de Gouw", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Graham Feingold", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Khosro Ghobadi-Far", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Mike Hardesty", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Jose Jimenez", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Kris Karnauskas", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Ben Livneh", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Sara Meerow", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Steven Nerem", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Anne Sheehan", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Katherine Siegel", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Maggie Tolbert", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Dave Turner", target: "CIRES Fellows", predicate: "associatedWith" },
+    { source: "Paul Ziemann", target: "CIRES Fellows", predicate: "associatedWith" },
+    // end fellows
   ],
 };
 
 // TODO: add
-//  CIRES Fellows
 //  OMB
 //  NCAR/CISL
 
