@@ -593,6 +593,8 @@ const meta_graph = {
     { id: "Patrick Ressler", group: 0 },
     { id: "Hannan Khan", group: 0 },
     { id: "Robert Levine", group: 0 },
+    // 
+    { id: "Heather Cox", group: 0 },
     // { id: "", group: 0 },
     // echopype
     {
@@ -1752,6 +1754,12 @@ const meta_graph = {
       source: "Patrick Ressler",
       target: "Alaska Fisheries Science Center",
       predicate: "associatedWith",
+    },
+    { source: "Heather Cox", target: "AA-SI", predicate: "associatedWith" },
+    {
+      source: "Heather Cox",
+      target: "Northeast Fisheries Science Center",
+      predicate: "projectManager",
     },
     { source: "Brett Layman", target: "AA-SI", predicate: "associatedWith" },
     { source: "Camilo Roa", target: "AA-SI", predicate: "associatedWith" },
