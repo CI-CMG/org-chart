@@ -1942,14 +1942,14 @@ function App() {
 
       <div id="topLeft">
         <span
-          style={{ fontFamily: "Arial", fontSize: "0.7em", color: "cyan", opacity: "0.75", letterSpacing: "0.125em" }}
+          style={{ fontFamily: "Arial", fontSize: "0.7em", color: "forestgreen", opacity: "0.75", letterSpacing: "0.125em" }}
         >
           {`v${import.meta.env.VITE_REACT_APP_VERSION}`}
         </span>
       </div>
 
       <div id="bottomLeft">
-        <a href="https://github.com/CI-CMG/org-chart/" target="_blank"><FaGithub /></a>
+        <a href="https://github.com/CI-CMG/org-chart/" target="_blank"><FaGithub style={{ color: "forestgreen"}} /></a>
       </div>
 
       <div ref={containerRef}>
