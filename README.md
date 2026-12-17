@@ -11,8 +11,8 @@ Data derived from [NCEI Org Chart](https://docs.google.com/spreadsheets/d/1wYRAv
 ## Entities
 
 There are three types of entities:
- - people (e.g. 'rudy klucik', group: 0,)
- - groups (e.g. 'marine geology & geophysics developers', group: 1)
+ - people (e.g. 'John Doe', group: 0,)
+ - groups (e.g. 'Marine Geology & Geophysics Developers', group: 1)
  - projects (e.g. 'EchoFish', group: 2)
 
 ## Contributing
@@ -25,7 +25,7 @@ In the meta_graph constant you can add a new node.
 
 Be sure to add an 'id', which needs to be unique and will connect nodes to other nodes.
 ```json
-{ id: "Rudy Klucik", longName: "Rudy Klucik", group: 0 },
+{ id: "John Doe", longName: "John Doe", group: 0 },
 ```
 For the 'group' you would put a '0' for a person, a '1' for a group (like 'NCEI'), or a '2' for a project (like 'Tugboat'). The 'longName' variable is optional and meant for longer names that typically get abbrevated, e.g.
 for 'NOAA' you would do something like:
@@ -45,11 +45,11 @@ Description fields are optionally allowable for all entities.
 ### Adding an Edge
 Adding an edge just requires two node ids added under the 'links', e.g.:
 ```json
-{ source: "Rudy Klucik", target: "EchoFish", predicate: "associatedWith" },
+{ source: "John Doe", target: "EchoFish", predicate: "associatedWith" },
 ```
-connects the node, 'Rudy Klucik' to the node 'EchoFish'. The predicate is generically 'associatedWith' for now but will change in future iterations.
+connects the node, 'John Doe' to the node 'EchoFish'. The predicate is generically 'associatedWith' for now but will change in future iterations.
 
-To keep the graph more clean, try and connect people to the lowest denomination group you can. E.g. I could connect 'Rudy Klucik' to {'NOAA', 'NESDIS', 'NCEI', 'MGG', 'GSB Dev Team', 'CU', 'CIRES', 'CMC', etc.} but instead we opt to connect just {'GSB Dev Team', 'CMC'}.
+To keep the graph more clean, try and connect people to the lowest denomination group you can. E.g. I could connect 'John Doe' to {'NOAA', 'NESDIS', 'NCEI', 'MGG', 'GSB Dev Team', 'CU', 'CIRES', 'CMC', etc.} but instead we opt to connect just {'GSB Dev Team', 'CMC'}.
 
 The convention for direction is generally:
  - person --> project
@@ -78,7 +78,6 @@ https://organizationalphysics.com/2015/02/09/organizational-design-the-differenc
   - ~~create s3 bucket~~
 - add validation with python on check-in to nodes/edges
 - add resize handler
-- get others to contribute
 - create api
 
 
