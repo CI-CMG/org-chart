@@ -13,7 +13,7 @@ const meta_graph = {
     { id: "Quincy Cantu", group: 0 },
     { id: "Rachel Peterson", group: 0 },
     { id: "Vidhyadhari Gondle", group: 0 },
-    { id: "Rachel Typrin", group: 0 },
+    { id: "Rachel Typrin", description: "I am thrilled to be joining CIRES and NCEI as a software developer on the MGG team. I graduated from Drexel University with a degree in Software Engineering but I’m originally from the Bay Area, California. I love all things research and some of my previous work has been using ML algorithms to study brain connectivity, and publishing a research paper in the Journal of Documentation on Hopecore. In my free time I love going on hikes and walks, reading, and being with friends and family.", group: 0 },
     //
     { id: "Alexander Hoelzemann", group: 0 },
     { id: "Qin Lv", group: 0 },
@@ -24,6 +24,8 @@ const meta_graph = {
     { id: "Carrie Wall Bell", longName: "Carrie Wall Bell", group: 0 },
     { id: "Nic Arcos", group: 0 },
     { id: "Aaron Sweeney", group: 0 },
+    { id: "Avery Wood", description: "My name is Avery, and I'm so happy to be joining the NCEI Natural Hazards team as a Junior Data Manager! I’m entering my sophomore year at CU Boulder, majoring in Ecology and Evolutionary Biology with minors in both Art Practices and Geography. I’m so excited to work with CIRES and gain hands-on experience in the field of data science for a solid foundation to pursue future careers. I am originally from Broomfield Colorado, but now I'm in Erie. In my free time I love to ride, train, and show horses with my friends and trainer, but I also love to try different foods, watch movies and thrift in my free time!", group: 0 },
+    { id: "Andrew Richardet", description: "The new water level data manager. Andrew recently moved here from Madison, WI", group: 0 },
     { id: "Lindsey Wright", group: 0 },
     { id: "Ayesha Genz", group: 0 },
     { id: "Jennifer Jencks", group: 0 },
@@ -35,8 +37,9 @@ const meta_graph = {
     { id: "Zoe Anderson", group: 0 },
     { id: "Luke Pitstick", group: 0 },
     { id: "Rory OFlynn", group: 0 },
-    { id: "Michelle", group: 0 }, // B-team
     { id: "Tate Voeller", description: "Hello! I am Tate Voeller. I'm excited to join CIRES as a junior data manager on the Multibeam Bathymetry team. I am at CU Boulder studying Atmosphere and Oceanic Science with a minor in Geography. I am looking forward to getting some valuable experience in the industry. I have passions to pursue a PhD in Oceanography or Climate sciences. I am from Louisville, CO and in my free time I play CU club Ultimate Frisbee, climb, bike, ski, and hike Colorado's 14ers.", group: 0 }, // B-Team
+    { id: "Michelle Aftosmis", description: "My name is Michelle, and I’m joining the Multibeam Bathymetry team as a Junior Data Manager. I am entering my senior year at CU Boulder, majoring in Environmental Studies, with minors in Atmospheric & Oceanic Sciences and Geography. My coursework really sparked my interest in geospatial data and its applications to ocean systems. I plan to pursue a Master's degree focusing on environmental data science, and I'm absolutely thrilled to be gaining hands-on experience and learning from everyone at CIRES. I enjoy spending time outdoors, with my friends and family, and painting.", group: 0 },
+
     // { id: "Bary Eakins", group: 0 },
     { id: "Rob Redmon", group: 0 },
     { id: "Douglas Rao", group: 0 },
@@ -820,8 +823,9 @@ const meta_graph = {
     { source: "Jessica Nation", target: "BTeam", predicate: "associatedWith" },
     { source: "Kevin Lally", target: "BTeam", predicate: "associatedWith" },
     { source: "Jennifer Jencks", target: "BTeam", predicate: "associatedWith" },
-    { source: "Michelle", target: "BTeam", predicate: "associatedWith" },
+    // { source: "Michelle", target: "BTeam", predicate: "associatedWith" },
     { source: "Tate Voeller", target: "BTeam", predicate: "associatedWith" },
+    { source: "Michelle Aftosmis", target: "BTeam", predicate: "associatedWith" },
     {
       source: "Daniel Alemayehu",
       target: "BTeam",
@@ -843,6 +847,8 @@ const meta_graph = {
     { source: "Nic Arcos", target: "Hazel", predicate: "associatedWith" },
     { source: "Marigrams", target: "Hazel", predicate: "associatedWith" },
     { source: "Nic Arcos", target: "Hazards Team", predicate: "associatedWith" },
+    { source: "Avery Wood", target: "Hazards Team", predicate: "juniorDataManager" },
+    { source: "Andrew Richardet", target: "Hazards Team", predicate: "waterLevelDataManager" },
     { source: "Aaron Sweeney", target: "Hazards Team", predicate: "associatedWith" },
     { source: "Kelly Stroker", target: "Hazards Team", predicate: "associatedWith" },
     { source: "Lindsey Wright", target: "Hazards Team", predicate: "associatedWith" },
@@ -851,7 +857,7 @@ const meta_graph = {
     { source: "Chris Slater", target: "Hazards Team", predicate: "associatedWith" },
     { source: "Hazel", target: "Hazards Team", predicate: "associatedWith" },
     {
-      source: "Aaron Sweeney",
+      source: "Andrew Richardet",
       target: "Marigrams",
       predicate: "associatedWith",
     },
